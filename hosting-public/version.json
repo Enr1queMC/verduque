@@ -1,7 +1,7 @@
 {
   "versionCode": 1,
   "versionName": "1.0",
-  "urlApk": "https://verduque-1c534.web.app/downloads/verduque-v1.0.apk",
+  "urlApk": "https://github.com/Enr1queMC/verduque/releases/download/v1.0/verduque-v1.0.apk",
   "notas": "Versión inicial de Verduque con calculadora de ventas, administración de precios y modo sin internet.",
   "obligatoria": false
 }
