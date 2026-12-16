@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-web
+.env
+.firebase
+*.jks
+*.keystore
+keystore/
+releases/
+android/app/release
+android/local.properties
+hosting-public/downloads/*.apk

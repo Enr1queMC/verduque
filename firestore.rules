@@ -1,0 +1,22 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Cualquiera puede leer productos y configuración del negocio (para la web pública).
+    // Solo un usuario autenticado (el dueño) puede escribir.
+    // Si deseas restringirlo aún más a un correo específico, cambia isOwner() por:
+    // return request.auth != null && request.auth.token.email == 'tu-correo@ejemplo.com';
+    function isOwner() {
+      return request.auth != null;
+    }
+
+    match /products/{productId} {
+      allow read: if true;
+      allow create, update, delete: if isOwner();
+    }
+
+    match /settings/{docId} {
+      allow read: if true;
+      allow create, update, delete: if isOwner();
+    }
+  }
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Verduque</string>
+    <string name="title_activity_main">Verduque</string>
+    <string name="package_name">com.verduque.tienda</string>
+    <string name="custom_url_scheme">com.verduque.tienda</string>
+</resources>
